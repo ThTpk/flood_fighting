@@ -90,6 +90,13 @@ ol{margin:0;padding-left:1.3em;display:grid;gap:6px;font-size:14px}
 .big small{font-family:var(--f-body);font-size:14px;color:var(--muted);font-weight:400;margin-left:6px}
 .sub{font-size:13px;color:var(--muted)}
 .fit{font-size:14px;background:var(--accent-soft);border-radius:6px;padding:10px 12px}
+.warn ul{margin:0;padding-left:1.2em;display:grid;gap:6px;font-size:14px}
+.warn{background:var(--managed-bg);border-radius:6px;padding:12px}
+.warn h3{color:var(--managed)}
+.pfig{grid-column:1/-1;margin:0;display:grid;gap:8px;min-width:0}
+.pfig-s{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+.pfig svg{display:block;width:100%;min-width:820px;max-width:1100px;height:auto;margin:0 auto}
+.pfig figcaption{font-size:13px;color:var(--muted)}
 .costs{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px;display:grid;gap:12px}
 .costs h2{font-family:var(--f-display);font-weight:600;font-size:20px;margin:0}
 .chart{overflow-x:auto}
@@ -104,7 +111,8 @@ ol{margin:0;padding-left:1.3em;display:grid;gap:6px;font-size:14px}
 .crow .v{font-family:var(--f-mono);font-size:12px;font-variant-numeric:tabular-nums;text-align:right;color:var(--muted)}
 .axis{display:grid;grid-template-columns:190px 1fr 92px;gap:12px;padding:0 6px}
 .axis .t{position:relative;height:18px;border-top:1px solid var(--line)}
-.axis span{position:absolute;top:3px;transform:translateX(-50%);font-family:var(--f-mono);font-size:11px;color:var(--muted)}
+.axis>.t{grid-column:2}
+.axis .t span{position:absolute;top:3px;transform:translateX(-50%);font-family:var(--f-mono);font-size:11px;color:var(--muted)}
 .rlist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .rlist a{color:var(--accent);text-decoration:none;font-weight:500;font-size:14px}
 .rlist a:hover{text-decoration:underline}
@@ -163,12 +171,12 @@ ol{margin:0;padding-left:1.3em;display:grid;gap:6px;font-size:14px}
   <section class="costs">
     <h2>กลุ่ม 3: ค่าใช้จ่ายต่อรอยต่อ 1 จุด</h2>
     <div class="chart"><div class="cgrid" id="jgrid"></div></div>
-    <p class="foot">รอยต่อ 6–7 จุด ความยาวรอยต่อจุดละประมาณ 3–3.5 ม. (ยอดกำแพงถึงท้องคาน) ชุดที่แนะนำคือปิดเหนือดินด้วย F (หรือ G ถ้างบจำกัด) ร่วมกับปลั๊กใต้ดิน H รวม 7 จุดพร้อมค่าขนย้ายเครื่องจักร Jet grouting และหลุมทดสอบ ประมาณ 0.63–1.2 ล้านบาท (F+H) หรือ 0.56–1.1 ล้านบาท (G+H) ต่ำกว่าการทำม่านกันซึมตลอดแนวมาก ถ้าสำรวจแล้วพบว่าน้ำเข้าทางรอยต่อเป็นหลัก</p>
+    <p class="foot">รอยต่อ 6–7 จุด ความยาวรอยต่อจุดละประมาณ 3–3.5 ม. (ยอดกำแพงถึงท้องคาน) ชุดที่แนะนำคือปิดเหนือดินด้วย F (หรือ G ถ้างบจำกัด) ร่วมกับปลั๊กใต้ดิน H รวม 7 จุดพร้อมค่าขนย้ายเครื่องจักร Jet grouting และหลุมทดสอบ ประมาณ 0.63–1.2 ล้านบาท (F+H) หรือ 0.56–1.1 ล้านบาท (G+H) ต่ำกว่าการทำม่านกันซึมตลอดแนวมาก ถ้าสำรวจแล้วพบว่าน้ำเข้าทางรอยต่อเป็นหลัก ถ้าหลุมทดสอบยืนยันว่าช่องเปิดอยู่เฉพาะระดับคานและใต้คานเป็นดินเหนียว ใช้ปลั๊กคอนกรีต I แทน H ได้ รวม 7 จุดพร้อมหลุมทดสอบประมาณ 0.27–0.6 ล้านบาท (F+I) ถ้าใต้คานเป็นทราย ให้ทำ H และใช้ I เสริม</p>
   </section>
 
   <section class="costs refs">
     <h2>มาตรฐาน คู่มือ และกรณีศึกษา</h2>
-    <p class="foot">มาตรฐานและคู่มือใช้ประกอบการกำหนดวิธีทำงาน การตรวจรับ และการเขียน TOR ส่วนกรณีศึกษาเป็นรายงานวิจัยและบทความวิชาการที่บันทึกพฤติกรรมจริงของน้ำซึมและผลของวิธีแก้ ตรวจลิงก์ทุกรายการแล้ว (กลุ่ม 3 ตรวจเมื่อ 21 ต.ค. 2569) มาตรฐาน ACI 224.1R, ACI 546R, ACI 504R และ EN 12063 ไม่ได้ใส่ลิงก์ไว้ เพราะเปิดอ่านได้แค่บทคัดย่อหรือหน้าขายเท่านั้น</p>
+    <p class="foot">มาตรฐานและคู่มือใช้ประกอบการกำหนดวิธีทำงาน การตรวจรับ และการเขียน TOR ส่วนกรณีศึกษาเป็นรายงานวิจัยและบทความวิชาการที่บันทึกพฤติกรรมจริงของน้ำซึมและผลของวิธีแก้ ตรวจลิงก์ทุกรายการแล้ว (กลุ่ม 3 ตรวจเมื่อ 21 ต.ค. 2569 และทางเลือก I เมื่อ 18 ธ.ค. 2569) มาตรฐาน ACI 224.1R, ACI 546R, ACI 504R และ EN 12063 ไม่ได้ใส่ลิงก์ไว้ เพราะเปิดอ่านได้แค่บทคัดย่อหรือหน้าขายเท่านั้น</p>
     <div class="rgrid" id="ggrid"></div>
   </section>
 
@@ -201,6 +209,9 @@ const JTOP2=[[-6,1.0,0],[-2.25,1.0,0],[-1.9,0.95,0],[-1.5,0.03,-0.1],[-0.6,0.02,
 const JBEAM=[[-6,-1.05,0],[-3.2,-0.6,0],[-2.6,-0.4,0],[-1.6,-0.4,0],[-1.0,-0.25,0.15],[-0.55,0.02,0.35]];
 const JDEEP=[[-7,-2.3,0],[-4,-3.3,0],[-2.1,-3.0,0],[-1.3,-1.7,0.2],[-0.62,0.02,0.35]];
 function cut3(path,xb){const out=[path[0]];for(let i=1;i<path.length;i++){const a=path[i-1],b=path[i];if((a[0]-xb)*(b[0]-xb)<=0&&a[0]!==b[0]){const t=(xb-a[0])/(b[0]-a[0]);out.push([xb,a[1]+t*(b[1]-a[1]),a[2]+t*(b[2]-a[2])]);return out}out.push(b)}return out}
+
+/* ---------- section drawing for option I ---------- */
+const PLUG_SVG='<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ภาพมองจากด้านบนและภาพตัดขวางของปลั๊กคอนกรีตไม่หดตัวในช่องรอยต่อ" viewBox="0 0 1500 900" font-family="inherit" font-size="21" fill="#1c2b39"><defs><marker id="plA" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0L9,4.5L0,9z" fill="#1672b5"/></marker><pattern id="plC" width="26" height="26" patternUnits="userSpaceOnUse"><rect width="26" height="26" fill="#f0b35c"/><circle cx="6" cy="7" r="3" fill="#c98527"/><circle cx="18" cy="18" r="4" fill="#c98527"/></pattern></defs><rect width="1500" height="900" fill="#fff"/><text x="30" y="42" font-size="26" font-weight="bold">ก. มองจากด้านบน ที่ระดับคานใต้ดิน</text><text x="770" y="42" font-size="26" font-weight="bold">ข. ภาพตัดขวางผ่านช่องรอยต่อ</text><line x1="735" y1="20" x2="735" y2="880" stroke="#c5ced6" stroke-width="2"/><rect x="30" y="70" width="680" height="190" fill="#cfe6f5"/><text x="50" y="105">ฝั่งคลอง (กั้นน้ำและสูบแห้งแล้ว)</text><rect x="30" y="460" width="680" height="170" fill="#e9dcc3"/><text x="50" y="610">ฝั่งหมู่บ้าน (หลุมขุดเปิด)</text><rect x="30" y="260" width="255" height="200" fill="#aab3bb"/><rect x="455" y="260" width="255" height="200" fill="#aab3bb"/><text x="75" y="368">ปลายคานช่วงที่ 1</text><text x="495" y="368">ปลายคานช่วงที่ 2</text><rect x="285" y="260" width="170" height="200" fill="url(#plC)"/><rect x="425" y="260" width="30" height="200" fill="#4d8f5b"/><rect x="425" y="260" width="30" height="34" fill="#222"/><rect x="425" y="426" width="30" height="34" fill="#222"/><rect x="235" y="242" width="270" height="18" fill="#8a5a2b"/><rect x="235" y="460" width="270" height="18" fill="#8a5a2b"/><line x1="285" y1="222" x2="455" y2="222" stroke="#1c2b39" stroke-width="2"/><path d="M285 212v20M455 212v20" stroke="#1c2b39" stroke-width="2"/><text x="370" y="208" text-anchor="middle">10–15 ซม.</text><line x1="285" y1="262" x2="285" y2="458" stroke="#c0392b" stroke-width="5"/><g font-size="20"><rect x="35" y="660" width="26" height="22" fill="url(#plC)"/><text x="72" y="679">คอนกรีตไม่หดตัวผสมหินเกล็ด</text><rect x="35" y="698" width="26" height="22" fill="#8a5a2b"/><text x="72" y="717">แบบหล่อสองด้าน อุดขอบกันน้ำปูนรั่ว</text><rect x="35" y="736" width="26" height="22" fill="#c0392b"/><text x="72" y="755">ด้านที่ยึดเกาะ: สกัดผิวหยาบ</text><rect x="35" y="774" width="26" height="22" fill="#4d8f5b"/><text x="72" y="793">ด้านที่ขยับได้: แผ่นยืดหยุ่นหนาประมาณ 20 มม.</text><rect x="35" y="812" width="26" height="22" fill="#222"/><text x="72" y="831">ยาแนว PU ปิดขอบแผ่นยืดหยุ่น (หลังถอดแบบ)</text></g><rect x="770" y="400" width="700" height="290" fill="#e0cfae"/><rect x="770" y="690" width="700" height="150" fill="#a98f74"/><text x="790" y="800" fill="#fff">ชั้นดินเหนียวทึบน้ำ (ต้องยืนยันจากผลเจาะดิน)</text><rect x="770" y="290" width="120" height="250" fill="#8cc3e6"/><text x="785" y="280">น้ำคลอง</text><path d="M890 250h26v330h-26z" fill="#5d6b78"/><text x="800" y="235">แผงกั้นน้ำชั่วคราว</text><rect x="916" y="400" width="130" height="178" fill="#fff"/><rect x="1162" y="400" width="130" height="178" fill="#fff"/><path d="M916 400v178h130M1162 578h130V400" fill="none" stroke="#8a6d3b" stroke-width="2"/><rect x="1062" y="100" width="84" height="290" fill="#dfe3e6" stroke="#8b959e" stroke-dasharray="8 6" stroke-width="2"/><text x="1165" y="130">ช่องเหนือดิน:</text><text x="1165" y="158">ปิดด้วย F หรือ G ภายหลัง</text><rect x="1062" y="390" width="84" height="240" fill="url(#plC)"/><rect x="1046" y="380" width="16" height="198" fill="#8a5a2b"/><rect x="1146" y="380" width="16" height="198" fill="#8a5a2b"/><path d="M1046 430L960 578M1162 430L1250 578" stroke="#8a5a2b" stroke-width="8"/><line x1="1030" y1="545" x2="1180" y2="545" stroke="#c0392b" stroke-width="3" stroke-dasharray="9 6"/><text x="1305" y="520" font-size="20">ระดับท้องคาน</text><path d="M1300 518L1184 544" stroke="#c0392b" stroke-width="2"/><text x="1305" y="570" font-size="20">ฝังต่ำกว่าท้อง</text><text x="1305" y="596" font-size="20">คาน ≥ 30 ซม.</text><path d="M1300 585L1150 608" stroke="#1c2b39" stroke-width="2"/><text x="1305" y="392" font-size="20">ระดับดินเดิม</text><path d="M850 560C880 670 1040 665 1104 665S1260 665 1300 625" fill="none" stroke="#1672b5" stroke-width="5" stroke-dasharray="13 8" marker-end="url(#plA)"/><text x="770" y="868" fill="#1672b5">เส้นประ: น้ำยังลอดใต้ปลั๊กได้ ถ้าใต้คานเป็นทราย ต้องทำ H ร่วมด้วย</text></svg>';
 
 /* ---------- methods ---------- */
 const M=[
@@ -306,7 +317,7 @@ const M=[
  cam:[[6.2,3.6,9.6],[-1.8,-1.5,0]]},
 {id:'F',grp:3,k:'F',chip:'แถบยางยึดอีพ็อกซี่',code:'กลุ่ม 3 · ทางเลือก F',name:'ปิดรอยต่อด้วยแถบยางยึดอีพ็อกซี่',en:'Bonded flexible joint strip (FPO tape + epoxy)',
  principle:'รื้ออิฐฉาบปูนออก อุดแกนรอยต่อด้วยโฟมแข็งหรือยาแนวเพื่อรองรับ แล้วติดแถบยางยืดหยุ่นกว้าง 20–30 ซม. คร่อมรอยต่อด้วยกาวอีพ็อกซี่ทั้งสองฝั่ง ตรงกลางแถบไม่ยึดติดจึงยืดหดตามการขยับของกำแพงได้ ระบบนี้ใช้กับโครงสร้างกักเก็บน้ำ ติดฝั่งคลองซึ่งเป็นฝั่งที่น้ำดันเข้าได้ผลดีที่สุด ถ้าต้องติดด้านใน ต้องมีแผ่นเหล็กยึดทับเพื่อรับแรงดันน้ำ',
- flow:{wall:['s-stopped','หยุด','แถบยางปิดช่องตั้งแต่ยอดกำแพงถึงท้องคาน'],under:['s-flow','ไหล','ยังลัดผ่านใต้ท้องคานและระหว่างเสาเข็ม ใช้ H ร่วม']},
+ flow:{wall:['s-stopped','หยุด','แถบยางปิดช่องตั้งแต่ยอดกำแพงถึงท้องคาน'],under:['s-flow','ไหล','ยังลัดผ่านใต้ท้องคานและระหว่างเสาเข็ม ใช้ H หรือ I ร่วม']},
  stepsTitle:'ขั้นตอนหลัก',
  steps:['กั้นน้ำชั่วคราวฝั่งคลองเฉพาะจุด สูบน้ำออก และขุดเปิดถึงท้องคาน','รื้ออิฐและปูนฉาบในช่องออก ขัดผิวคอนกรีตสองข้างรอยต่อกว้างข้างละ 10–15 ซม. ให้สะอาดและแห้ง','อุดแกนรอยต่อด้วยโฟมแข็งหรือโฟมเส้น (Backer rod) กับยาแนว PU เพื่อรองรับแถบยางจากแรงดันน้ำ','ทากาวอีพ็อกซี่ วางแถบยาง กดรีดให้แนบ แล้วทากาวทับขอบ ส่วนกลางแถบเว้นไม่ทากาวให้ยืดหดได้ ต่อแถบด้วยการเชื่อมความร้อนตามคู่มือผู้ผลิต'],
  cost:'20,000–45,000',cu:'บาท/จุด',unit:'รวมกั้นน้ำชั่วคราวและขุดเปิด รอยต่อยาวจุดละประมาณ 3–3.5 ม.',extra:'7 จุด ≈ 0.14–0.32 ล้านบาท',
@@ -317,7 +328,7 @@ const M=[
  cam:[[-10.2,3.6,7.2],[-2.1,0.2,0]]},
 {id:'G',grp:3,k:'G',chip:'ไส้ยืดหยุ่น + แผ่นปิด',code:'กลุ่ม 3 · ทางเลือก G',name:'อุดแกนด้วยวัสดุยืดหยุ่นและปิดด้วยแผ่นปิดรอยต่อ',en:'Preformed joint filler + cover plates + sealant',
  principle:'ยาแนวทั่วไปรับรอยต่อกว้างได้ไม่เกินประมาณ 4 ซม. ช่อง 10–15 ซม. จึงใช้ยาแนวปิดตรง ๆ ไม่ได้ วิธีนี้อัดแผ่นอุดรอยต่อชนิดยางฟองน้ำหรือ PVC เต็มช่อง แล้วปิดหน้าทั้งสองฝั่งด้วยแผ่นสแตนเลสหรือ HDPE ที่รองด้วยแผ่นยาง ยึดพุกฝั่งเดียว อีกฝั่งปล่อยให้เลื่อน ยาแนวใช้เฉพาะตามขอบแผ่นซึ่งแคบ ราคาถูกและทำง่ายกว่า F แต่ทนแรงดันน้ำได้น้อยกว่า',
- flow:{wall:['s-managed','ลดลง','กันได้ดีเมื่อแรงดันต่ำ อาจซึมที่ขอบแผ่นเมื่อน้ำคลองสูง'],under:['s-flow','ไหล','ยังลัดผ่านใต้ท้องคาน ใช้ H ร่วม']},
+ flow:{wall:['s-managed','ลดลง','กันได้ดีเมื่อแรงดันต่ำ อาจซึมที่ขอบแผ่นเมื่อน้ำคลองสูง'],under:['s-flow','ไหล','ยังลัดผ่านใต้ท้องคาน ใช้ H หรือ I ร่วม']},
  stepsTitle:'ขั้นตอนหลัก',
  steps:['รื้ออิฐและปูนฉาบในช่องออก ทำความสะอาดหน้าคอนกรีต','อัดแผ่นอุดรอยต่อชนิดยางฟองน้ำหรือ PVC (Preformed joint filler) เต็มช่อง ตั้งแต่ท้องคานถึงยอดกำแพง','ติดแผ่นปิดรอยต่อกว้างประมาณ 30 ซม. ทั้งสองฝั่ง รองด้วยแผ่นยาง EPDM ยึดพุกฝั่งเดียว อีกฝั่งเจาะรูยาวให้เลื่อนได้','ยาแนว PU ตามขอบแผ่น และตรวจซ่อมยาแนวทุก 3–5 ปี'],
  cost:'10,000–25,000',cu:'บาท/จุด',unit:'วัสดุและค่าแรง รอยต่อยาวจุดละประมาณ 3–3.5 ม.',extra:'7 จุด ≈ 0.07–0.18 ล้านบาท',
@@ -336,7 +347,20 @@ const M=[
  groups:['joint','jH','jboil'],hideOld:true,xray:true,
  paths:[f(JTOP,'pass',.7,.8),f(cut3(JBEAM,-2.42),'blocked',1),f(cut3(JDEEP,-2.42),'blocked',.8),f([[-7.8,-2.3,0],[-4,-5.8,0],[-2.1,-7.25,0],[-0.9,-5.6,0.2],[-0.6,-3,0.35]],'fade',.3,.35)],
  labels:[['เสาดินซีเมนต์ 3 ต้นคร่อมช่องรอยต่อ',[-2.08,-3.4,0]],['ลึกถึงชั้นดินเหนียว',[-2.08,-6.75,0.7]],['เหนือดินต้องปิดด้วย F หรือ G',[-2.05,2.7,0]]],
- cam:[[6.8,1.8,10.4],[-1.9,-2.9,0]]}
+ cam:[[6.8,1.8,10.4],[-1.9,-2.9,0]]},
+{id:'I',grp:3,k:'I',chip:'ปลั๊กคอนกรีตในแบบหล่อ',code:'กลุ่ม 3 · ทางเลือก I',name:'เข้าแบบหล่อเทคอนกรีตไม่หดตัวอุดช่องใต้ดิน',en:'Formed non-shrink concrete plug between beam ends',
+ principle:'ขุดเปิดช่องระหว่างปลายคานลงไปต่ำกว่าท้องคาน ตั้งแบบหล่อปิดด้านคลองและด้านใน แล้วเทคอนกรีตชนิดไม่หดตัว (Non-shrink) จนเต็มช่อง วัสดุนี้ชดเชยการหดตัว จึงลดช่องว่างที่ผิวสัมผัสเมื่อแข็งตัว แต่เป็นวัสดุแข็งที่ไม่ยืดตามกำแพง จึงให้ยึดเกาะปลายคานด้านเดียว อีกด้านคั่นด้วยแผ่นยืดหยุ่นหนาประมาณ 20 มม. และยาแนว PU ปิดขอบ รอยต่อกว้าง 10–15 ซม. จะเหลือประมาณ 2 ซม. ซึ่งยาแนวรับได้',
+ flow:{wall:['s-flow','ไหล','ช่องเหนือดินต้องปิดด้วย F หรือ G ร่วม'],under:['s-managed','ลดลง','ช่องระหว่างปลายคานถูกปิด แต่น้ำยังลอดใต้ปลั๊กและระหว่างเสาเข็มได้']},
+ stepsTitle:'ขั้นตอนหลัก',
+ steps:['ยืนยันจากหลุมทดสอบและเกจวัดรอยต่อก่อน ถ้าน้ำขุ่นหรือมีทราย ให้หยุดและทำ H ก่อน เพราะการอุดช่องอย่างเดียวจะดันน้ำไปผุดที่จุดใหม่','กั้นน้ำฝั่งคลองเฉพาะจุด สูบน้ำ และขุดเปิดต่ำกว่าท้องคานประมาณ 30 ซม. (วิศวกรกำหนดค่าจริง) ติดตั้งค้ำยันก่อนให้คนลงหลุม ทำทีละรอยต่อ','รื้ออิฐ ดิน และรากไม้ สกัดผิวปลายคานด้านที่ยึดเกาะให้หยาบ ล้างและพรมน้ำให้ชุ่มโดยไม่มีน้ำขัง','ติดแผ่นยืดหยุ่นหนาประมาณ 20 มม. เต็มผิวปลายคานอีกด้าน','ตั้งแบบหล่อสองด้าน อุดขอบกันน้ำปูนรั่ว และค้ำยันให้รับแรงดันคอนกรีตสด','ผสมปูนเกราท์ตามปริมาณน้ำที่ผู้ผลิตกำหนด แล้วเติมหินเกล็ด เทต่อเนื่องจากด้านเดียวจนเต็ม ห้ามเติมน้ำเพิ่มและห้ามเทขณะน้ำไหลผ่านช่อง','บ่มอย่างน้อย 3 วันและคุมระดับน้ำต่อเนื่อง ถอดแบบเมื่อคอนกรีตมีกำลังตามที่วิศวกรกำหนด แล้วยาแนว PU ปิดขอบแผ่นยืดหยุ่นทั้งสองหน้า','ถมดินเหนียวกลับเป็นชั้นและบดอัด ปิดช่องเหนือดินด้วย F หรือ G แล้วตรวจหลังน้ำคลองสูงอย่างน้อย 1 รอบ'],
+ cautions:['ห้ามเทยึดติดปลายคานทั้งสองด้าน เว้นแต่วิศวกรยืนยันว่ารอยต่อหยุดขยับแล้ว','ถ้าใต้คานเป็นทราย ต้องทำ H ร่วมด้วย','ถ้าน้ำที่สูบออกขุ่นหรือก้นหลุมปูด ให้หยุดสูบ ปล่อยน้ำกลับเข้าหลุม และแจ้งวิศวกร','SikaGrout-214-11 TH ที่ใช้เป็นตัวอย่าง กำหนดช่องเทแบบไม่ผสมหินไว้ 10–70 มม. ช่องกว้างกว่านี้ต้องผสมหินและให้ผู้ผลิตยืนยันส่วนผสม'],
+ cost:'15,000–35,000',cu:'บาท/จุด',unit:'รวมกั้นน้ำ ขุดเปิด ค้ำยัน แบบหล่อ และปูนเกราท์ประมาณ 3–8 ถุง/จุด',extra:'7 จุด ≈ 0.11–0.25 ล้านบาท · เฉพาะค่าปูนอ้างอิงราคาขาย (≈ 345–467 บาท/ถุง 25 กก.) ส่วนอื่นเป็นค่าประมาณ ต้องยืนยันด้วยใบเสนอราคา',
+ refs:[['SikaGrout-214-11 TH (Product Data Sheet)','https://tha.sika.com/dam/dms/th01/7/sikagrout_-214-11th.pdf','ปูนเกราท์ไม่หดตัวสำหรับเทปริมาณมาก ปริมาณน้ำ ช่องเทที่รับได้ และการผสมหินสำหรับโพรงขนาดใหญ่ (PDF)']],fit:'ช่องเปิดอยู่ที่ระดับคาน ดินใต้คานเป็นดินเหนียว กั้นน้ำและขุดเปิดได้ และไม่พบทรายไหลมากับน้ำ ใช้ผู้รับเหมาทั่วไปได้ ไม่ต้องมีเครื่อง Jet grouting',
+ fig:PLUG_SVG,figCap:'แบบปลั๊กคอนกรีตไม่หดตัว ไม่ตามมาตราส่วน ขนาดและความลึกจริงต้องให้วิศวกรกำหนด',
+ groups:['joint','jI'],pit:true,hideOld:true,xray:true,
+ paths:[f(JTOP,'pass',.7,.8),f(cut3(JBEAM,-2.62),'blocked',1),f([[-7,-2.3,0],[-4,-3.3,0],[-2.1,-3.0,0],[-.6,-2.2,.2],[.5,.02,.4]],'boil',.5,.6)],
+ labels:[['ปลั๊กคอนกรีตไม่หดตัว',[-1.75,.22,0]],['แบบหล่อ (ถอดหลังบ่ม)',[-1.55,-.95,.42]],['หลุมขุดเปิดมีค้ำยัน',[-.1,-.1,-.95]],['น้ำยังลอดใต้ปลั๊กได้',[-1.9,-2.8,0]],['เหนือดินต้องปิดด้วย F หรือ G',[-1.95,1.0,0]]],
+ cam:[[4.2,1.5,2.6],[-1.5,-.7,0]]}
 ];
 /* ---------- guideline references (from the solution report) ---------- */
 const GD={
@@ -362,11 +386,13 @@ const GD={
  c1193:['ASTM C1193','Standard Guide for Use of Joint Sealants','https://store.astm.org/c1193-16.html','แนวทางเลือกและติดตั้งยาแนวชนิดเหลว รวมถึงวัสดุรองหลังยาแนว (ฉบับเต็มต้องซื้อ)'],
  d1752:['ASTM D1752','Preformed Sponge Rubber, Cork and Recycled PVC Expansion Joint Fillers','https://store.astm.org/d1752-18.html','สเปกแผ่นอุดรอยต่อขยายตัวชนิดยางฟองน้ำ ไม้ก๊อก และ PVC สำหรับงานคอนกรีตและงานก่อ (ฉบับเต็มต้องซื้อ)'],
  em3500:['USACE EM 1110-1-3500','Chemical Grouting (1995)','https://www.tugraz.at/fileadmin/user_upload/Institute/IAG/Files/09_Chemical_Grouting-USACE.pdf','ชนิดสารอัดฉีด (ซิลิเกต อะคริเลต ยูรีเทน) และความเหมาะสมตามชนิดดิน ใช้ตัดน้ำซึมในชั้นทราย (PDF)'],
+ c1107:['ASTM C1107/C1107M','Packaged Dry, Hydraulic-Cement Grout (Nonshrink)','https://store.astm.org/c1107_c1107m-26.html','สเปกปูนเกราท์ไม่หดตัวสำเร็จรูป ใช้ระบุวัสดุใน TOR (ฉบับเต็มต้องซื้อ)'],
+ em2002:['USACE EM 1110-2-2002','Evaluation and Repair of Concrete Structures (1995)','https://apps.dtic.mil/sti/pdfs/ADA402915.pdf','หัวข้อ 5-3 การเตรียมผิวคอนกรีตเดิม และ 6-33 การเทคอนกรีตใต้น้ำ ซึ่งให้ลดการไหลผ่านจุดเทจนคอนกรีตมีกำลังพอ (PDF)'],
  tis1390:['มอก. 1390-2566','เข็มพืดเหล็กรีดร้อน (สมอ.)','https://service.tisi.go.th/fulltext/TIS1390-2566.pdf','หน้าตัด เกรดเหล็ก เกณฑ์ความคลาดเคลื่อน และการทดสอบ ใช้ตรวจรับเข็มพืดเหล็ก (PDF)'],
  dpt:['กรมโยธาธิการฯ','แบบงานเขื่อนป้องกันตลิ่ง','https://www.yotathai.com/yotanews/river-bank-protection','เอกสาร 17 หน้าเรื่องการเขียนแบบเขื่อนป้องกันตลิ่ง จัดทำโดยกรมโยธาธิการและผังเมือง (PDF)'],
  bca:['พ.ร.บ.ควบคุมอาคาร 2522','รั้วและกำแพงตามกฎหมายควบคุมอาคาร','https://www.nakhoncity.org/law/pdf/law060268.pdf','รั้วหรือกำแพงที่ติดที่สาธารณะถือเป็นอาคาร ต้องขออนุญาตก่อสร้าง (PDF)']
 };
-const GL={p1:['usbr2398','iwall'],p2:['fema1032','em1901','em1913','po2021','erdc2020','iwall'],p3:['em2102','iwall','fema1032'],F:['em2102','c1193'],G:['c920','c1193','d1752','em2102'],H:['en12716','em3500','sph2024'],urgent:['ffh','fema1032','em1913'],A:['usbr2398'],B:['em1913','fema484','em1901','ced','erdc2020'],C:['aph','em2504','tis1390','laronge'],D:['en12716','sph2024','ucdavis','laronge'],E:['em2102','iwall','thai2011','dpt','bca']};
+const GL={p1:['usbr2398','iwall'],p2:['fema1032','em1901','em1913','po2021','erdc2020','iwall'],p3:['em2102','iwall','fema1032'],F:['em2102','c1193'],G:['c920','c1193','d1752','em2102'],H:['en12716','em3500','sph2024'],I:['em2002','c1107','d1752','em2102'],urgent:['ffh','fema1032','em1913'],A:['usbr2398'],B:['em1913','fema484','em1901','ced','erdc2020'],C:['aph','em2504','tis1390','laronge'],D:['en12716','sph2024','ucdavis','laronge'],E:['em2102','iwall','thai2011','dpt','bca']};
 const BASE_LABELS=[['คลอง',[-6.5,1.3,1.5]],['พื้นที่ด้านใน',[5.8,2.9,-1]],['ชั้นดินที่น้ำซึมผ่านได้',[4.6,-3.2,Z]],['ชั้นดินเหนียวทึบน้ำ',[4.6,-7.1,Z]]];
 
 /* ---------- three.js scene ---------- */
@@ -387,13 +413,16 @@ const sun=new THREE.DirectionalLight(0xffffff,0.75);sun.position.set(6,12,9);sce
 const mat=(c,o={})=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:.9,metalness:0},o));
 const box=(x0,x1,y0,y1,z0,z1,m)=>{const g=new THREE.BoxGeometry(x1-x0,y1-y0,z1-z0);const me=new THREE.Mesh(g,m);me.position.set((x0+x1)/2,(y0+y1)/2,(z0+z1)/2);return me};
 function extrude(pts,m,z0=-4,z1=4){const s=new THREE.Shape();pts.forEach((p,i)=>i?s.lineTo(p[0],p[1]):s.moveTo(p[0],p[1]));const g=new THREE.ExtrudeGeometry(s,{depth:z1-z0,bevelEnabled:false});g.translate(0,0,z0);return new THREE.Mesh(g,m)}
-const G={};['base','old','boil','ripple','urgent','A','B','C','D','E','joint','j0','jF','jG','jH','jboil'].forEach(k=>{G[k]=new THREE.Group();scene.add(G[k])});
+const G={};['base','old','boil','ripple','urgent','A','B','C','D','E','joint','j0','jF','jG','jH','jI','jboil'].forEach(k=>{G[k]=new THREE.Group();scene.add(G[k])});
 
 // soil strata
 const soilMats=[mat(0x7c6a57),mat(0xb48d5c)];
 G.base.add(extrude([[-9,-8],[8,-8],[8,-6.5],[-9,-6.5]],soilMats[0]));
 G.base.add(extrude([[-9,-6.5],[8,-6.5],[8,0],[-2.2,0],[-4.5,-2],[-9,-2]],soilMats[1]));
-G.base.add(box(-1.95,8,0,0.015,-4,4,mat(0x7f9a5c))); // lawn
+const lawnM=mat(0x7f9a5c),lawn=box(-1.95,8,0,0.015,-4,4,lawnM);G.base.add(lawn);
+// lawn with an open pit at the joint (option I)
+const lawnX=mat(0x7f9a5c,{transparent:true,opacity:.22,depthWrite:false});
+[[-1.95,8,-4,-1,lawnM],[-1.95,8,1,4,lawnX],[-.1,8,-1,1,lawnX]].forEach(([a,b,c,d,m])=>G.jI.add(box(a,b,0,.015,c,d,m)));
 // canal water
 const waterM=mat(0x2f86ab,{transparent:true,opacity:.5,roughness:.3});
 G.base.add(extrude([[-9,-2],[-4.5,-2],[-2.2,0],[-9,0]],waterM,-4,3.98));
@@ -490,6 +519,13 @@ const jgM=mat(0xc9c2ae);
 {const c=new THREE.Mesh(new THREE.CylinderGeometry(.3,.3,6.6,22),jgM);c.position.set(-2.08,-3.3,0);G.jH.add(c);}
 [-0.42,0.42].forEach(z=>{const c=new THREE.Mesh(new THREE.CylinderGeometry(.3,.3,5.8,22),jgM);c.position.set(-2.08,-3.7,z);G.jH.add(c)});
 G.jH.add(box(-2.2,-1.95,-0.8,2.4,-GW+.005,GW-.005,mat(0x6f6658)));
+// jI: formed non-shrink concrete plug (bonded one side, compressible strip on the other)
+G.jI.add(box(-2.55,-1.6,-1.1,0,-GW+.002,GW-.042,mat(0xf0b35c)));
+G.jI.add(box(-2.55,-1.6,-1.1,0,GW-.04,GW-.002,mat(0x4d8f5b)));
+const formM=mat(0x8a5a2b,{transparent:true,opacity:.38,depthWrite:false});
+[[-1.595,-1.545],[-2.605,-2.555]].forEach(([a,b])=>G.jI.add(box(a,b,-.85,.12,-.34,.34,formM)));
+[-.22,.22].forEach(z=>{const b=box(-.03,.03,-.55,.55,-.03,.03,mat(0x8a5a2b));b.position.set(-1.25,-.55,z);b.rotation.z=Math.PI/6;G.jI.add(b)});
+{const e=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(1.45,1.1,2)),new THREE.LineBasicMaterial({color:0x3a2e26}));e.position.set(-.825,-.55,0);G.jI.add(e);}
 // boil next to joint
 {const c=new THREE.Mesh(new THREE.ConeGeometry(.3,.12,20),sandM);c.position.set(-0.6,.06,0.38);G.jboil.add(c);}
 
@@ -539,9 +575,11 @@ function renderPanel(m){
  '<div class="sec"><h3>ผลต่อทางน้ำ</h3><div class="frow">'+fr('น้ำซึมผ่านตัวกำแพง',m.flow.wall)+fr('น้ำลอดใต้ฐานราก',m.flow.under)+'</div></div>'+
  (m.fit?'<div class="fit"><b>เหมาะกับ</b> '+esc(m.fit)+'</div>':'')+'</div><div class="pcol">'+
  '<div class="sec"><h3>'+esc(m.stepsTitle)+'</h3><ol>'+m.steps.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol></div>'+
+ (m.cautions?'<div class="sec warn"><h3>ข้อควรระวัง</h3><ul>'+m.cautions.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul></div>':'')+
  '<div class="cost"><h3 style="margin:0;font:600 12px/1.2 var(--f-body);letter-spacing:.06em;color:var(--muted)">ค่าใช้จ่ายโดยประมาณ</h3><div class="big">'+m.cost+'<small>'+m.cu+'</small></div><div class="sub">'+esc(m.unit)+(m.extra?' · '+esc(m.extra):'')+'</div></div></div>'+
  '<div class="pcol">'+(GL[m.id].length?'<div class="sec"><h3>มาตรฐาน คู่มือ และกรณีศึกษา</h3>'+glList(GL[m.id])+'</div>':'')+
- (m.refs.length?'<div class="sec"><h3>ดูวัสดุและภาพงานจริง</h3>'+refList(m.refs)+'</div>':'')+'</div>';
+ (m.refs.length?'<div class="sec"><h3>ดูวัสดุและภาพงานจริง</h3>'+refList(m.refs)+'</div>':'')+'</div>'+
+ (m.fig?'<figure class="pfig"><div class="pfig-s" tabindex="0">'+m.fig+'</div><figcaption>'+esc(m.figCap)+'</figcaption></figure>':'');
 }
 function refList(r){return '<ul class="rlist">'+r.map(([t,u,n])=>'<li><a href="'+u+'" target="_blank" rel="noopener noreferrer">'+esc(t)+'</a><span class="rn">'+esc(n)+'</span></li>').join('')+'</ul>'}
 function glList(r){return '<ul class="rlist">'+r.map(k=>{const[c,t,u,n,cs]=GD[k];return '<li><span class="cd'+(cs?' case':'')+'">'+(cs?'กรณีศึกษา · ':'')+esc(c)+'</span><a href="'+u+'" target="_blank" rel="noopener noreferrer">'+esc(t)+'</a><span class="rn">'+esc(n)+'</span></li>'}).join('')+'</ul>'}
@@ -551,9 +589,9 @@ document.getElementById('ggrid').innerHTML=M.filter(m=>GL[m.id].length).map(m=>'
 function select(i,instant){cur=i;const m=M[i];
  tabs.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i));
  tabs.querySelectorAll('.tgroup').forEach(w=>w.classList.toggle('on',+w.dataset.g===m.grp));
- ['boil','ripple','urgent','A','B','C','D','E','joint','j0','jF','jG','jH','jboil'].forEach(k=>G[k].visible=m.groups.includes(k));
+ ['boil','ripple','urgent','A','B','C','D','E','joint','j0','jF','jG','jH','jI','jboil'].forEach(k=>G[k].visible=m.groups.includes(k));
  soilMats.forEach(mm=>{const x=!!m.xray;mm.transparent=x;mm.opacity=x?.42:1;mm.depthWrite=!x;mm.needsUpdate=true});
- G.old.visible=!m.hideOld;crack.visible=m.crack!=='none';crackM.color.set(m.crack==='sealed'?0xd6a21e:0x3a2e26);
+ G.old.visible=!m.hideOld;lawn.visible=!m.pit;crack.visible=m.crack!=='none';crackM.color.set(m.crack==='sealed'?0xd6a21e:0x3a2e26);
  buildParticles(m);setLabels(m);renderPanel(m);
  document.querySelectorAll('.crow').forEach(r=>r.classList.toggle('on',r.dataset.m===m.id));
  const to=[new THREE.Vector3(...m.cam[0]),new THREE.Vector3(...m.cam[1])];
@@ -570,7 +608,7 @@ CR.forEach(([n,id,a,b])=>{const r=document.createElement('button');r.type='butto
  r.innerHTML='<span class="n">'+n+'</span><span class="track"><span class="bar" style="left:'+lg(a)+'%;width:'+(lg(b)-lg(a))+'%"></span></span><span class="v">'+a.toLocaleString('en-US')+'–'+b.toLocaleString('en-US')+'</span>';
  const mi=M.findIndex(m=>m.id===id);if(mi>=0)r.onclick=()=>{select(mi);stage.scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest'})};else r.style.cursor='default';cg.appendChild(r)});
 const JLO=5000,JHI=200000,jl=v=>(Math.log(v)-Math.log(JLO))/(Math.log(JHI)-Math.log(JLO))*100;
-const JR=[['สำรวจรอยต่อ (เหมาจ่าย)','p3',20000,40000],['G ไส้ยืดหยุ่น + แผ่นปิด','G',10000,25000],['F แถบยางยึดอีพ็อกซี่','F',20000,45000],['H ปลั๊ก Jet grouting','H',45000,80000],['ชุดแนะนำ F+H ต่อจุด','pkg',65000,125000]];
+const JR=[['สำรวจรอยต่อ (เหมาจ่าย)','p3',20000,40000],['G ไส้ยืดหยุ่น + แผ่นปิด','G',10000,25000],['F แถบยางยึดอีพ็อกซี่','F',20000,45000],['H ปลั๊ก Jet grouting','H',45000,80000],['I ปลั๊กคอนกรีตในแบบหล่อ','I',15000,35000],['ชุดแนะนำ F+H ต่อจุด','pkg',65000,125000]];
 const jg=document.getElementById('jgrid');
 JR.forEach(([n,id,a,b])=>{const r=document.createElement('button');r.type='button';r.className='crow'+(id==='pkg'?' pkg':'');r.dataset.m=id;
  r.innerHTML='<span class="n">'+n+'</span><span class="track"><span class="bar" style="left:'+jl(a)+'%;width:'+(jl(b)-jl(a))+'%"></span></span><span class="v">'+a.toLocaleString('en-US')+'–'+b.toLocaleString('en-US')+'</span>';
